@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسب الساعات</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <h1 id="title">حاسب الساعات الشهرية</h1>
+        <div class="header-buttons">
+            <button id="toggleLang">EN</button>
+            <button id="toggleDark">🌙</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="add-entry">
+            <h2 id="addEntryTitle">إضافة معهد وحصة</h2>
+            <label id="labelType">نوع المعهد:</label>
+            <select id="instituteType">
+                <option value="special">خاص</option>
+                <option value="official">رسمي</option>
+            </select>
+            <label id="labelName">اسم المعهد:</label>
+            <input type="text" id="instituteName" placeholder="اسم المعهد">
+            <label id="labelHours">عدد الساعات:</label>
+            <input type="number" id="hours" placeholder="0">
+            <label id="labelRate">سعر الساعة:</label>
+            <input type="number" id="rate" placeholder="0">
+            <button id="saveEntry">حفظ</button>
+        </section>
+
+        <section id="dashboard">
+            <h2 id="dashboardTitle">لوحة التحكم</h2>
+            <div id="specialInstitutes">
+                <h3 id="specialTitle">المعاهد الخاصة</h3>
+                <table>
+                    <thead>
+                        <tr><th>المعهد</th><th>الساعات</th><th>المبلغ</th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <p id="totalSpecial">الإجمالي: 0</p>
+            </div>
+
+            <div id="officialInstitutes">
+                <h3 id="officialTitle">المعاهد الرسمية</h3>
+                <table>
+                    <thead>
+                        <tr><th>المعهد</th><th>الساعات</th><th>المبلغ</th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <p id="totalOfficial">الإجمالي: 0</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
